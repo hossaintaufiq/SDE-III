@@ -30,4 +30,4 @@ else :
 
 
 
-print(f'Welcome, {name} . Age= {age}\nYour total marks is {total_marks}. \nAvarage Mark is = {average_marks} \nYou are {status} with the grade of {grade}' )
+print(f'Welcome, {name} . Age= {age}\nYour total marks is {total_marks}. \nAvarage Mark is = {average_marks:.2f} \nYou are {status} with the grade of {grade}' )
